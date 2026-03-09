@@ -19,6 +19,8 @@ public class ClientController {
 
     }
 
+
+
     public void deleteById(Long id){
         service.deleteById(id);
 
@@ -30,6 +32,10 @@ public class ClientController {
 
     public Client findByDni(String dni){
         return service.findByDni(dni);
+    }
+
+    public Client findById(Long id){
+        return service.findById(id);
     }
 
     public void update(Long id, String dni, String name, String surname){

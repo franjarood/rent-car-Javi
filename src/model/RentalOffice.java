@@ -63,4 +63,6 @@ public class RentalOffice {
     public void addRental(Rental rental) {
         rentals.add(rental);
     }
+
+
 }

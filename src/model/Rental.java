@@ -18,7 +18,6 @@ public abstract class Rental {
         this.car = car;
         this.client = client;
         this.rentalOffice = rentalOffice;
-        this.car.addRental(this);
     }
 
     public Rental(Date startDate, Date endDate, Car car, Client client, RentalOffice rentalOffice) {
@@ -27,7 +26,6 @@ public abstract class Rental {
         this.car = car;
         this.client = client;
         this.rentalOffice = rentalOffice;
-        this.car.addRental(this);
     }
 
     public Long getId() {

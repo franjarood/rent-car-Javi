@@ -19,7 +19,6 @@ public class Car {
         this.model = model;
         this.rentals = new ArrayList<>();
         this.rentaloffice = rentaloffice;
-        this.model.addCar(this);
     }
 
     public Car(Long id, String licensePlate, Model model, RentalOffice rentaloffice) {
@@ -28,7 +27,6 @@ public class Car {
         this.model = model;
         this.rentals = new ArrayList<>();
         this.rentaloffice = rentaloffice;
-        this.model.addCar(this);
     }
 
     public Long getId() {
@@ -70,4 +68,6 @@ public class Car {
     public void setRentaloffice(RentalOffice rentaloffice) {
         this.rentaloffice = rentaloffice;
     }
+
+
 }

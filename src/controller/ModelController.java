@@ -1,0 +1,40 @@
+package controller;
+
+import model.Client;
+import service.ClientServiceImpl;
+import service.IClientService;
+import service.IModelService;
+
+import java.util.ArrayList;
+
+public class ModelController {
+
+    private IModelService service;
+    public ClientController() {
+        service = new ClientServiceImpl();
+    }
+
+    public void add(String dni, String name, String surname){
+        Client client = new Client(dni, name, surname);
+        service.add(client);
+
+    }
+
+    public void deleteById(Long id){
+        service.deleteById(id);
+
+    }
+
+    public ArrayList findAll(){
+        return service.findAll();
+    }
+
+    public Client findByDni(String dni){
+        return service.findByDni(dni);
+    }
+
+    public void update(Long id, String dni, String name, String surname){
+        Client client = new Client(id, dni, name, surname);
+        service.update(client);
+    }
+}

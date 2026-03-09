@@ -25,6 +25,9 @@ public class ClientServiceImpl implements IClientService{
         return repository.findAll();
     }
 
+    @Override
+    public Client findById(Long id) { return repository.findById(id); }
+
 
     public Client findByDni(String dni) {
         return repository.findByDni(dni);
